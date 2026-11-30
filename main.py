@@ -86,5 +86,5 @@ def predict(data: IrisRequestData):
     return IrisResponseData(
         predicted_class=predicted_class,
         probabilities=probabilities,
-        model_status="iris_onnx_v1.0",
+        model_status="iris_onnx_v1.1_updated",
     )
